@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Мой первый Brython-скрипт</title>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3.12.3/brython.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3.12.3/brython_stdlib.js"></script>
+</head>
+
+<body onload="brython()">
+
+    <h1>Результат выполнения Python-кода:</h1>
+
+    <pre id="my-output"></pre>
+
+    <script type="text/python">
+        # Сначала мы должны указать Brython, куда выводить текст (в элемент с id="my-output")
+        import sys
+        sys.stdout = open('my-output', 'w')
+
+        # Твой простой код:
+        print("Привет, мир!")
+        print("Этот текст запущен из ссылки!")
+
+    </script>
+</body>
+</html>
